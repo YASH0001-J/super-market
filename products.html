@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Harvest Hall Grocery Catalog</title>
+    <meta name="description"
+        content="Shop fruits, vegetables, dairy, bakery, pantry staples, care products, and household essentials.">
+    <meta name="keywords"
+        content="grocery supermarket, fresh produce, online grocery, bakery, dairy, household essentials">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="products">
+    <div data-site-header></div>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="crumbs">
+                    <ol class="breadcrumb-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li>/</li>
+                        <li>Products</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section class="page-hero">
+            <div class="container page-hero-grid">
+                <div class="page-hero-card">
+                    <p class="eyebrow">Products</p>
+                    <h1>Shop the full Harvest Hall assortment</h1>
+                    <p>Browse best sellers and everyday essentials with filtering, sorting, price controls, wishlist
+                        tools, cart actions, quick views, and responsive product cards.</p>
+                    <div class="inline-actions"><span class="chip active">Filter Products</span><span
+                            class="chip active">Quick View</span><span class="chip active">Wishlist UI</span></div>
+                </div>
+                <div class="page-hero-card floating-card"><img src="assets/images/pantry.svg"
+                        alt="Shop the full Harvest Hall assortment" loading="lazy"></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar"><label><span>Category</span><select
+                            data-filter-category></select></label><label><span>Sort By</span><select data-filter-sort>
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Top Rated</option>
+                            <option value="name">Name</option>
+                        </select></label><label><span>Price Range</span><input type="range" min="2" max="25" step="1"
+                            value="25" data-filter-price>
+                        <div class="range-output" data-price-output></div>
+                    </label><label><span>Search</span><input type="search" placeholder="Search products"
+                            data-filter-search></label></div>
+                <div class="product-grid" style="margin-top:24px" data-products-grid></div>
+                <div class="pagination" data-pagination></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Popular Picks</th>
+                                <th>Highlights</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Fresh Foods</td>
+                                <td>Fruits, Vegetables, Dairy, Bakery</td>
+                                <td>Daily replenishment, freshness-first handling</td>
+                            </tr>
+                            <tr>
+                                <td>Pantry</td>
+                                <td>Rice, Flour, Pulses, Spices, Oils</td>
+                                <td>Family packs, value pricing, premium staples</td>
+                            </tr>
+                            <tr>
+                                <td>Home & Care</td>
+                                <td>Personal Care, Baby Care, Cleaning, Kitchen Essentials</td>
+                                <td>Trusted brands and practical home solutions</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div data-site-footer></div>
+    <div data-global-ui></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

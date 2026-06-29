@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest Hall | Premium Grocery Supermarket</title>
+    <meta name="description"
+        content="A premium responsive grocery supermarket website with products, offers, categories, and family essentials.">
+    <meta name="keywords"
+        content="grocery supermarket, fresh produce, online grocery, bakery, dairy, household essentials">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="index">
+    <div data-site-header></div>
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-card">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Fresh. Fast. Family Ready.</p>
+                        <h1>Everything You Need, All Under One Roof.</h1>
+                        <p>Harvest Hall brings premium produce, bakery favorites, chilled dairy, pantry staples, home
+                            essentials, and same-day convenience into one polished shopping experience.</p>
+                        <div class="hero-actions"><a class="button" href="products.html">Shop Now</a><a
+                                class="ghost-button" href="categories.html">Explore Categories</a></div>
+                        <form class="quick-search"><input type="search"
+                                placeholder="Search fruits, dairy, bakery, home essentials"><button class="button"
+                                type="submit">Search Store</button></form>
+                    </div>
+                </div>
+                <div class="hero-side">
+                    <div class="floating-card page-hero-card"><img src="assets/images/hero-market.svg"
+                            alt="Premium grocery market" loading="eager"></div>
+                    <div class="promo-banner">
+                        <p class="eyebrow">Weekend Family Value</p>
+                        <h3>Spend $60 and unlock free same-day delivery plus surprise bakery treats.</h3>
+                        <p class="section-subtitle">Big-store assortment with neighborhood service, careful sourcing,
+                            and a checkout flow built for speed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Featured Categories</p>
+                        <h2 class="section-title">Curated aisles for every part of the home</h2>
+                        <p class="section-subtitle">Fresh produce, daily staples, and household essentials presented
+                            with a cleaner, more premium feel.</p>
+                    </div><a class="ghost-button" href="categories.html">View All Categories</a>
+                </div>
+                <div class="grid-4" data-categories-grid></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Best Sellers</p>
+                        <h2 class="section-title">Fast-moving favorites customers reorder every week</h2>
+                    </div><a class="ghost-button" href="products.html">See Full Catalog</a>
+                </div>
+                <div class="product-grid" data-home-products></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="promo-banner">
+                    <div class="section-header">
+                        <div>
+                            <p class="eyebrow">Today's Offers</p>
+                            <h2 class="section-title">Special pricing before the timer runs out</h2>
+                            <p class="section-subtitle">Festival-ready savings, combo picks, and quick pantry deals for
+                                the week ahead.</p>
+                        </div><a class="button" href="offers.html">Browse Offers</a>
+                    </div>
+                    <div class="countdown" data-countdown></div>
+                </div>
+                <div class="product-grid" style="margin-top:24px" data-offer-products></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container grid-3">
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Fresh Products</h3>
+                    <p>Produce, dairy, and bakery items move through carefully managed freshness windows.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Affordable Prices</h3>
+                    <p>Large-format value backed by weekly deals, combo savings, and smart family packs.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Same-day drop-offs, pickup windows, and reliable order handoff with live support.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                    <h3>Secure Payments</h3>
+                    <p>Checkout flows designed to feel smooth, fast, and trustworthy across every device.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>100% Quality</h3>
+                    <p>Private-label and branded items are sourced with a strong quality promise.</p>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Family Friendly</h3>
+                    <p>Wide assortment for working homes, festive gatherings, and everyday convenience.</p>
+                </article>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Loved By Customers</p>
+                        <h2 class="section-title">Reviews from busy households and smart shoppers</h2>
+                    </div>
+                </div>
+                <div class="reviews-grid">
+                    <article class="review-card reveal">
+                        <h3>“Fresh produce that actually lasts.”</h3>
+                        <p>Our weekly fruits and greens arrive crisp, well packed, and consistently better than the
+                            usual supermarket run.</p><strong>Priya Sharma</strong>
+                    </article>
+                    <article class="review-card reveal">
+                        <h3>“Fast delivery without premium-store stress.”</h3>
+                        <p>Harvest Hall feels polished and premium, but the pricing and delivery speed still work for a
+                            real family routine.</p><strong>Daniel Brooks</strong>
+                    </article>
+                    <article class="review-card reveal">
+                        <h3>“A one-stop basket builder.”</h3>
+                        <p>I can finish groceries, baby care, cleaners, and bakery items in one order without bouncing
+                            between sites.</p><strong>Maria Patel</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="stats-strip">
+                    <article class="stat-item"><strong data-counter="50000"
+                            data-suffix="+">0</strong><span>Customers</span></article>
+                    <article class="stat-item"><strong data-counter="20000"
+                            data-suffix="+">0</strong><span>Products</span></article>
+                    <article class="stat-item"><strong data-counter="10" data-suffix="+">0</strong><span>Years
+                            Experience</span></article>
+                    <article class="stat-item"><strong data-counter="100" data-suffix="+">0</strong><span>Brands</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container info-grid">
+                <article class="info-card reveal">
+                    <p class="eyebrow">Delivery Information</p>
+                    <h3>Coverage built for modern neighborhoods</h3>
+                    <p>Standard, same-day, pickup, and bulk-order fulfillment with careful cold-chain handling for dairy
+                        and frozen items.</p>
+                    <div class="inline-actions"><span class="chip active">Same Day Delivery</span><span
+                            class="chip">Scheduled Slots</span><span class="chip">Pickup Service</span></div>
+                </article>
+                <article class="newsletter-card reveal">
+                    <div>
+                        <p class="eyebrow">Newsletter</p>
+                        <h3>Get new offers, weekend drops, and pantry alerts first</h3>
+                        <p class="section-subtitle">Join our mailing list for seasonal promotions, value packs, and
+                            store updates.</p>
+                    </div>
+                    <form class="newsletter-form"><input type="email" placeholder="Enter your email address"><button
+                            class="button" type="submit">Subscribe</button></form>
+                </article>
+            </div>
+        </section>
+    </main>
+    <div data-site-footer></div>
+    <div data-global-ui></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
