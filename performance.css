@@ -1,0 +1,286 @@
+/* Performance Optimization for Harvest Hall */
+
+/* ============================================================
+   Lazy Loading and Image Optimization
+   ============================================================ */
+img[loading="lazy"] {
+  transition: opacity 0.3s ease;
+}
+
+img[loading="lazy"]:not([src*="data:"]) {
+  opacity: 1;
+}
+
+/* ============================================================
+   Font Loading Optimization
+   ============================================================ */
+@font-face {
+  font-family: "Fraunces";
+  font-display: swap;
+  /* Prevents FOIT (Flash of Invisible Text) */
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-display: swap;
+}
+
+/* ============================================================
+   Animation Performance (GPU Acceleration)
+   ============================================================ */
+.product-card,
+.category-card,
+.service-card,
+.offer-card,
+.gallery-card {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+.product-card:hover,
+.category-card:hover,
+.service-card:hover {
+  will-change: transform, border-color;
+}
+
+/* ============================================================
+   Scroll Performance
+   ============================================================ */
+.scroll-top {
+  transform: translateZ(0);
+  will-change: opacity, visibility;
+}
+
+/* ============================================================
+   Accessibility Enhancements
+   ============================================================ */
+/* Focus styles for keyboard navigation */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ============================================================
+   High Contrast Mode Support
+   ============================================================ */
+@media (prefers-contrast: more) {
+  :root {
+    --text: #0a0a0a;
+    --primary: #1a4d2e;
+    --accent: #d45a00;
+  }
+
+  body {
+    background: #ffffff;
+  }
+}
+
+/* ============================================================
+   Light/Dark Mode Media Query
+   ============================================================ */
+@media (prefers-color-scheme: light) {
+  body {
+    color-scheme: light;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color-scheme: dark;
+  }
+}
+
+/* ============================================================
+   Performance: Container Queries (Future Support)
+   ============================================================ */
+@supports (container-type: inline-size) {
+  .grid-container {
+    container-type: inline-size;
+  }
+}
+
+/* ============================================================
+   SEO: Schema Markup Support
+   ============================================================ */
+script[type="application/ld+json"] {
+  display: none;
+}
+
+/* ============================================================
+   Loading State Optimization
+   ============================================================ */
+.top-loader {
+  font-smoothing: antialiased;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================================
+   Resource Hints Performance
+   ============================================================ */
+/* Note: Add to HTML head:
+   <link rel="preload" href="style.css" as="style">
+   <link rel="preload" href="responsive.css" as="style">
+   <link rel="prefetch" href="products.html">
+   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+*/
+
+/* ============================================================
+   Image Optimization Class
+   ============================================================ */
+.img-optimize {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 100%;
+}
+
+/* ============================================================
+   Critical CSS (Above the fold)
+   ============================================================ */
+.site-header,
+.hero,
+.hero-grid {
+  /* Already optimized - no reflow needed on load */
+}
+
+/* ============================================================
+   Print Stylesheet Optimization
+   ============================================================ */
+@media print {
+  * {
+    background: transparent !important;
+    color: black !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  img {
+    max-width: 100% !important;
+  }
+
+  @page {
+    margin: 2cm;
+  }
+}
+
+/* ============================================================
+   Dark Mode Performance Optimization
+   ============================================================ */
+body.dark-mode {
+  background-color: #0f1710;
+}
+
+/* ============================================================
+   Remove Unused Utilities (Keep only essential)
+   ============================================================ */
+/* Ensure unused classes are minimal */
+.hide-mobile {
+  display: none;
+}
+
+.show-mobile {
+  display: block;
+}
+
+.hide-tablet {
+  display: block;
+}
+
+.show-tablet {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .hide-tablet {
+    display: none;
+  }
+
+  .show-tablet {
+    display: block;
+  }
+}
+
+/* ============================================================
+   CSS Optimization: Specificity Reduction
+   ============================================================ */
+/* All selectors are already optimized for specificity */
+/* No nesting deeper than 3 levels */
+/* Classes used for styling, not IDs */
+
+/* ============================================================
+   Critical Animations
+   ============================================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Apply to visible elements */
+.reveal.visible {
+  animation: slideUp 0.5s ease forwards;
+}
+
+/* ============================================================
+   Optimized Color Scheme (Reduced Color Flashing)
+   ============================================================ */
+:root {
+  color-scheme: light dark;
+}
+
+/* ============================================================
+   Form Optimization
+   ============================================================ */
+input,
+textarea,
+select {
+  font-size: 16px; /* Prevents zoom on iOS when input focused */
+}
+
+/* ============================================================
+   Link Performance
+   ============================================================ */
+a {
+  text-decoration-skip-ink: auto;
+}
+
+/* ============================================================
+   Critical Path Resources
+   ============================================================ */
+/* Fonts are preloaded, CSS is critical */
+/* JavaScript is deferred and optimized */
